@@ -1,0 +1,90 @@
+#root {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+
+}
+
+
+.centered {
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.background_img {
+  position: fixed;
+  opacity: 0.35;
+  z-index: -1; /* to put to the back (hopefully) */
+  top: 0;
+  width: 100%;
+  align-items: stretch;
+  justify-content: stretch;
+  text-align: stretch;
+}
+
+
+.logo {
+  height: 6em;
+  padding: 1.5em;
+  will-change: filter;
+  transition: filter 300ms;
+}
+.logo:hover {
+  filter: drop-shadow(0 0 2em #646cffaa);
+}
+.logo.react:hover {
+  filter: drop-shadow(0 0 2em #61dafbaa);
+}
+
+/*
+Source - https://stackoverflow.com/a
+Posted by LeBen
+Retrieved 2025-12-07, License - CC BY-SA 3.0
+*/
+
+.section {
+  
+  background-size: cover; /* stretch to cover the whole container. These are unused rn I think */
+}
+
+/* Remove wrapper unless used */
+.wrapper {
+  width: 100%;
+  max-width: 100%;
+  margin: 0 auto;
+}
+
+.header-navbar{
+   position: fixed;
+   top: 0;
+   z-index: 1030; /* to prevent the navbar getting covered up by other content */
+   width: 100%;
+
+}
+
+@keyframes logo-spin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  a:nth-of-type(2) .logo {
+    animation: logo-spin infinite 20s linear;
+  }
+}
+
+.card {
+  padding: 2em;
+}
+
+.read-the-docs {
+  color: #888;
+  
+}
+
+
