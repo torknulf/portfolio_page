@@ -7,13 +7,18 @@ import earfbound from './assets/eatfbound.jpg'
 import './App.css'
 import Button from '@mui/material/Button'
 import Box from '@mui/material/Box'
-import Link from '@mui/material/Link'
 import ResponsiveAppBar from './ResponsiveAppBar'
 import BoxSx from './BoxSx'
-import TitlebarBelowImageList from './ImageList'
+
+import { BrowserRouter as Router, Routes, Route, Link } from 'react-router-dom';
+
+import PunkFantasyPage from "./GamedevPages/PunkFantasyPage.jsx"
+<Router>
+  <Route exact path="./GamedevPages/PunkFantasyPage.jsx" component={PunkFantasyPage} />
+</Router>
 
 
-
+//TOTO: Add to an image the following code without it becoming black  <Link to = {{pathname: "./GamedevPages/PunkFantasyPage.jsx"}}> img </Link>
 
 
 
@@ -38,15 +43,13 @@ function App() {
    
 
    <Box sx = {{marginTop: '42vh', height: '10vh', justifyContent: 'center', display: 'flex', alignContent: 'center', alignItems: 'center'}}>
+           <img src={viteLogo} className="logo" alt="Vite logo" />
+
      
-     <Link href="https://vite.dev" target = "_blank">
-      <img src={viteLogo} className="logo" alt="Vite logo" />
-     </Link>
-     
-     <Link href="https://react.dev" target = "_blank">
+
 
       <img src={reactLogo} className="logo react" alt="React logo" />
-     </Link>
+
 
 
     
@@ -76,23 +79,23 @@ function App() {
   <Box class = "centered" sx = {{display: 'flex'}}> 
 
   <figure class = "centered">
-  <Link href="https://vite.dev" target = "_blank">
+
   <img src={sammerGuy}/>
-  </Link>
+
   <figcaption>There he is</figcaption>
   </figure>
 
   <figure class = "centered">
-  <Link href="https://vite.dev" target = "_blank">
+
   <img src={sammerGuy}/>
-  </Link>
+
   <figcaption>There he also is</figcaption>
   </figure>
 
   <figure class = "centered">
-  <Link href="https://vite.dev" target = "_blank">
+
   <img src={sammerGuy}/>
-  </Link>
+
   <figcaption>There he is too</figcaption>
   </figure>
 
@@ -110,28 +113,24 @@ function App() {
 
         
   <figure class = "centered">
-  
- 
-    <img src={sammerGuy}/>
     
-  
+    <img src={sammerGuy}/>
 
-  
-  <figcaption>There he is</figcaption>
+  <figcaption>THIS GUY GOT A LINK</figcaption>
   </figure>
   
 
   <figure class = "centered">
-  <Link to="./GamedevPages/PunkFantasyPage" target = "_blank">
+
   <img src={sammerGuy}/>
-  </Link>
+
   <figcaption>There he also is</figcaption>
   </figure>
 
   <figure class = "centered">
-  <Link to="./GamedevPages/PunkFantasyPage" target = "_blank">
+
   <img src={sammerGuy}/>
-  </Link>
+
   <figcaption>There he is too</figcaption>
   </figure>
 
